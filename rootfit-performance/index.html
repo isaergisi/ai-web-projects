@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rootfit Performance | Sporcu beslenmesi, Denizli'den</title>
+<meta name="description" content="Rootfit Performance: 15 g proteinli barlar, proteinli zeytin ezmesi ve kraker, cennet elması atıştırmalıkları ve protein topları. İlave şeker yok, Denizli'de üretildi.">
+<meta name="theme-color" content="#E9EFE3">
+<meta property="og:title" content="Rootfit Performance">
+<meta property="og:description" content="Güç kökten gelir. Denizli'de üretilen sporcu atıştırmalıkları.">
+<meta property="og:image" content="img/bar-nar-kakao.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2316271B'/%3E%3Cpath d='M32 50C32 34 40 22 52 16 50 32 44 44 32 50Z' fill='%23C8E07A'/%3E%3Cpath d='M32 50C32 38 26 28 14 24 16 38 22 46 32 50Z' fill='%23E9EFE3'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/bar-nar-kakao.webp" as="image">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">İçeriğe geç</a>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="top">
+  <a href="#top" class="logo" aria-label="Rootfit ana sayfa">
+    <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="currentColor"/><path d="M32 50C32 34 40 22 52 16 50 32 44 44 32 50Z" fill="#C8E07A"/><path d="M32 50C32 38 26 28 14 24 16 38 22 46 32 50Z" fill="#E9EFE3"/></svg>
+    <span>ROOTFIT<sup>®</sup></span>
+  </a>
+  <nav class="nav" id="nav" aria-label="Ana menü">
+    <a href="#urunler">Mağaza</a>
+    <a href="#felsefe">Hakkımızda</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
+  <div class="head-right">
+    <button class="cart-btn" id="cartOpen" aria-label="Sepeti aç, 0 ürün">
+      <span>Sepet</span><b class="cart-count" id="cartCount">0</b>
+    </button>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Menüyü aç"><i></i></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HERO + PRODUCT WHEEL ============ -->
+<section class="hero" id="hero" aria-roledescription="carousel" aria-label="Öne çıkan ürünler">
+
+  <div class="hero-head">
+    <p class="kicker" data-enter>Performans atıştırmalıkları · Denizli</p>
+    <h1 class="hero-title" data-enter>
+      <span class="line">Güç</span>
+      <span class="line">kökten <em>gelir.</em></span>
+    </h1>
+  </div>
+
+  <!-- The wheel: one large invisible circle; products sit on its rim -->
+  <div class="stage" id="stage">
+    <div class="hero-halo" id="halo" aria-hidden="true"></div>
+    <ul class="wheel" id="wheel" style="--n:7; --pos:0"></ul>
+  </div>
+
+  <div class="hero-info" aria-live="polite">
+    <div class="info-swap" id="info">
+      <p class="info-cat" id="infoCat">Protein Bar</p>
+      <h2 class="info-name" id="infoName">Nar &amp; Kakao</h2>
+      <p class="info-desc" id="infoDesc">Ege narının mayhoşluğu ve kakao.</p>
+      <dl class="info-stats" id="infoStats"></dl>
+      <div class="info-buy">
+        <span class="info-price" id="infoPrice">64,90 TL</span>
+        <button class="btn btn-ink" id="infoAdd">Sepete ekle</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-controls">
+    <div class="counter" aria-hidden="true"><b id="cur">01</b><span>/</span><span id="tot">07</span></div>
+    <div class="progress" aria-hidden="true"><i id="bar"></i></div>
+    <div class="ctrl-btns">
+      <button class="round" id="prev" aria-label="Önceki ürün"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+      <button class="round" id="play" aria-label="Otomatik dönmeyi durdur"><svg class="i-pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg><svg class="i-play" viewBox="0 0 24 24"><path d="M7 5l12 7-12 7z"/></svg></button>
+      <button class="round round-ink" id="next" aria-label="Sonraki ürün"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+    </div>
+  </div>
+
+  <a href="#urunler" class="scroll-cue" aria-label="Ürünlere in"><span>Kaydır</span><i></i></a>
+</section>
+
+<!-- ============ BAND ============ -->
+<div class="band" aria-hidden="true">
+  <div class="band-track">
+    <span>15 g protein</span><span>İlave şeker yok</span><span>Koruyucu yok</span><span>Glutensiz</span><span>Denizli üretimi</span>
+    <span>15 g protein</span><span>İlave şeker yok</span><span>Koruyucu yok</span><span>Glutensiz</span><span>Denizli üretimi</span>
+  </div>
+</div>
+
+<!-- ============ FEATURED PRODUCTS ============ -->
+<section class="sec featured" id="urunler">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="kicker">01 — Mağaza</p>
+      <h2 class="display">Öne çıkanlar</h2>
+      <p class="sec-lead">Antrenman çantasına, ofis çekmecesine, kahvaltı sofrasına. Yedi ürün, tek kural: kısa içerik listesi.</p>
+    </header>
+    <div class="feat-grid" id="featGrid"></div>
+  </div>
+</section>
+
+<!-- ============ PHILOSOPHY ============ -->
+<section class="sec philosophy" id="felsefe">
+  <div class="wrap">
+    <p class="kicker" data-reveal>02 — Felsefemiz</p>
+    <p class="manifesto" id="manifesto">Sporcu beslenmesi laboratuvar tozuyla başlamaz. Toprakla başlar. ROOTFIT'in her ürünü Denizli'de üretiliyor; tarifin merkezinde Ege'nin narı, üzümü, zeytini ve cennet elması var. Proteini ekliyoruz, şekeri eklemiyoruz.</p>
+    <div class="phil-row">
+      <figure class="phil-img" data-reveal><img src="img/zeytin-ezmesi.webp" alt="Rootfit Proteinli Zeytin Ezmesi kavanozu" width="806" height="861"></figure>
+      <div class="phil-cols">
+        <article data-reveal><span class="num">01</span><h3>Kökten</h3><p>Meyve ve zeytin tarifin süsü değil, temeli. Tatlılık meyvenin kendisinden gelir.</p></article>
+        <article data-reveal><span class="num">02</span><h3>Fit</h3><p>Barda 15 g, ezme ve krakerde 12 g protein, yüksek lif. Ölçülü, taşınabilir porsiyonlar.</p></article>
+        <article data-reveal><span class="num">03</span><h3>Denizli</h3><p>Hepsi tek şehirde üretilip paketleniyor. Kısa tedarik zinciri, izlenebilir üretim.</p></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CHOOSE US ============ -->
+<section class="sec why" id="neden">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="kicker">03 — Neden <span lang="en">Rootfit</span></p>
+      <h2 class="display">Etiketi okuyun.</h2>
+      <p class="sec-lead">Paketlerin ön yüzünde yazan her şey, burada da yazıyor. Fazlası yok.</p>
+    </header>
+    <div class="why-grid">
+      <article class="why-big" data-reveal>
+        <h3>Paket başına protein</h3>
+        <ul class="meter" id="meter">
+          <li style="--v:15"><span>Protein Bar · 50 g</span><b>15 g</b><i></i></li>
+          <li style="--v:12"><span>Proteinli Zeytin Ezmesi</span><b>12 g</b><i></i></li>
+          <li style="--v:12"><span>Proteinli Zeytinli Kraker · 80 g</span><b>12 g</b><i></i></li>
+        </ul>
+        <p class="note">Değerler ürün etiketlerinde yazan protein miktarlarıdır.</p>
+      </article>
+      <article class="why-tile" data-reveal><span class="big">0</span><h3>İlave şeker</h3><p>Barlarda, ezmede, krakerde ve cennet elması cipsinde.</p></article>
+      <article class="why-tile" data-reveal><span class="big">0</span><h3>Koruyucu</h3><p>Raf ömrünü kimyasalla değil, kurutma ve ambalajla sağlıyoruz.</p></article>
+      <article class="why-tile tile-lime" data-reveal><span class="big">GF</span><h3>Glutensiz</h3><p>Barlar, ezme, kraker ve cips "gluten içermez" etiketli.</p></article>
+      <article class="why-tile tile-ink" data-reveal><span class="big">↑</span><h3>Yüksek lif</h3><p>Uzun süre tok tutan, kan şekerini dalgalandırmayan atıştırmalık.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PERFORMANCE ============ -->
+<section class="sec perf" id="performans">
+  <div class="wrap">
+    <header class="sec-head light" data-reveal>
+      <p class="kicker">04 — Performans</p>
+      <h2 class="display">Antrenmanın<br>her anına.</h2>
+    </header>
+    <div class="timeline" id="timeline">
+      <div class="tl-line" aria-hidden="true"><i id="tlFill"></i></div>
+      <article class="tl-item" data-reveal>
+        <span class="tl-time">−60 dk</span>
+        <div class="tl-img"><img src="img/cennet-elmasi-cipsi.webp" alt="Kurutulmuş Cennet Elması Cipsi" width="619" height="862"></div>
+        <h3>Öncesi</h3>
+        <p>Meyvenin kendi karbonhidratı: cennet elması cipsi, hafif ve hızlı enerji.</p>
+      </article>
+      <article class="tl-item" data-reveal>
+        <span class="tl-time">Ara</span>
+        <div class="tl-img"><img src="img/protein-toplari.webp" alt="Ceviz ve Fındık Protein Topları" width="753" height="900"></div>
+        <h3>Sırası</h3>
+        <p>Uzun yürüyüş, maç arası, uzun ders günü: cepte duran protein topları.</p>
+      </article>
+      <article class="tl-item" data-reveal>
+        <span class="tl-time">+30 dk</span>
+        <div class="tl-img"><img src="img/bar-nar-kakao.webp" alt="Protein Bar Nar ve Kakao" width="854" height="372"></div>
+        <h3>Sonrası</h3>
+        <p>Toparlanma için 15 g protein: Nar &amp; Kakao ya da Üzüm &amp; Kakao bar.</p>
+      </article>
+    </div>
+    <div class="perf-stats" data-reveal>
+      <div><b data-count="15">0</b><span>g protein / bar</span></div>
+      <div><b data-count="7">0</b><span>ürün</span></div>
+      <div><b data-count="1">0</b><span>şehir: Denizli</span></div>
+      <div><b data-count="0">0</b><span>g ilave şeker</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="sec quotes" id="yorumlar">
+  <div class="wrap">
+    <header class="sec-head" data-reveal>
+      <p class="kicker">05 — Yorumlar</p>
+      <h2 class="display">Sahadan notlar</h2>
+      <p class="sec-lead">Lansman öncesi örnek yorumlar. Gerçek müşteri yorumları geldikçe bu alan güncellenecek.</p>
+    </header>
+    <div class="quote-grid">
+      <figure class="quote" data-reveal>
+        <blockquote>“Antrenmandan sonra çantadan çıkan şey artık hep Nar &amp; Kakao. Tatlı krizi de bitti.”</blockquote>
+        <figcaption><b>Örnek yorum</b><span>Amatör koşucu</span></figcaption>
+      </figure>
+      <figure class="quote quote-lime" data-reveal>
+        <blockquote>“Zeytin ezmesini krakerle beraber alın. Kahvaltıda ve ofiste ikisi bir arada çok iyi gidiyor.”</blockquote>
+        <figcaption><b>Örnek yorum</b><span>Fitness salonu üyesi</span></figcaption>
+      </figure>
+      <figure class="quote" data-reveal>
+        <blockquote>“Cennet elması cipsi çocukların da favorisi oldu. İçinde meyveden başka bir şey yok.”</blockquote>
+        <figcaption><b>Örnek yorum</b><span>İki çocuk annesi</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ NEWSLETTER ============ -->
+<section class="sec news" id="iletisim">
+  <div class="wrap news-in" data-reveal>
+    <h2 class="display">Yeni tatlar<br>önce sana.</h2>
+    <form class="news-form" id="newsForm" novalidate>
+      <label for="email">E-posta adresin</label>
+      <div class="news-row">
+        <input id="email" name="email" type="email" autocomplete="email" placeholder="ad@ornek.com" required>
+        <button class="btn btn-ink" type="submit">Abone ol</button>
+      </div>
+      <p class="news-msg" id="newsMsg" role="status"></p>
+      <p class="news-note">Demo form, veriler kaydedilmez. Soruların için <a href="mailto:merhaba@rootfit.example">merhaba@rootfit.example</a></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <p class="foot-word" aria-hidden="true">ROOTFIT</p>
+    <div class="foot-grid">
+      <div><h4>Mağaza</h4><ul><li><a href="#urunler">Tüm ürünler</a></li><li><a href="#hero">Öne çıkan</a></li><li><a href="#neden">İçerikler</a></li></ul></div>
+      <div><h4>Marka</h4><ul><li><a href="#felsefe">Felsefemiz</a></li><li><a href="#performans">Performans</a></li><li><a href="#yorumlar">Yorumlar</a></li></ul></div>
+      <div><h4>Takip et</h4><ul><li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li><li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li><li><a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></li></ul></div>
+      <div><h4>Üretim</h4><ul><li><span>Denizli, Türkiye</span></li><li><a href="mailto:merhaba@rootfit.example">merhaba@rootfit.example</a></li></ul></div>
+    </div>
+    <div class="foot-bottom"><span>© 2026 Rootfit</span><span>E-ticaret ve pazarlama dönem projesi · Ödeme alınmaz</span><a href="#top">Başa dön ↑</a></div>
+  </div>
+</footer>
+
+<!-- ============ CART DRAWER ============ -->
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="drawer" aria-label="Sepet" aria-hidden="true" inert>
+  <div class="drawer-head"><h2>Sepet</h2><button class="round" data-close aria-label="Sepeti kapat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="lines" id="lines"></div>
+  <div class="drawer-foot" id="drawerFoot"></div>
+</aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/products.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
