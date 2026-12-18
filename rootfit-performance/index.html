@@ -62,6 +62,7 @@
       <p class="info-cat" id="infoCat">Protein Bar</p>
       <h2 class="info-name" id="infoName">Nar &amp; Kakao</h2>
       <p class="info-desc" id="infoDesc">Ege narının mayhoşluğu ve kakao.</p>
+      <button class="info-more" id="infoMore" data-detail="bar-nar">Ürün detayları <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       <dl class="info-stats" id="infoStats"></dl>
       <div class="info-buy">
         <span class="info-price" id="infoPrice">64,90 TL</span>
@@ -246,6 +247,21 @@
   <div class="lines" id="lines"></div>
   <div class="drawer-foot" id="drawerFoot"></div>
 </aside>
+<!-- ============ PRODUCT DETAIL ============ -->
+<div class="pd" id="pd" role="dialog" aria-modal="true" aria-labelledby="pdName" aria-hidden="true" inert>
+  <div class="pd-box" id="pdBox">
+    <button class="round pd-x" data-pd-close aria-label="Ürün detayını kapat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <div class="pd-media" id="pdMedia">
+      <img id="pdImg" src="img/bar-nar-kakao.webp" alt="">
+      <div class="pd-nav">
+        <button class="round" id="pdPrev" aria-label="Önceki ürün"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <span id="pdCount">01 / 07</span>
+        <button class="round" id="pdNext" aria-label="Sonraki ürün"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="pd-body" id="pdBody"></div>
+  </div>
+</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="js/products.js"></script>

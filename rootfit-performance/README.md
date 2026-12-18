@@ -16,6 +16,18 @@ Hero bölümünün ortasında, görünmeyen büyük bir çemberin çevresine diz
 - "Hareketi azalt" ayarı açık olan cihazlarda otomatik dönüş kapalı başlar.
 - Three.js veya WebGL yoktur; yalnızca CSS transform ve sade JavaScript kullanılır.
 
+## Ürün detay penceresi
+
+Öndeki ürüne, "Ürün detayları" bağlantısına veya mağazadaki herhangi bir karta tıklayınca açılır. Pencerede şunlar var:
+
+- Kategori, tat, açıklama ve öne çıkan değerler
+- Ambalajda yazan ibareler ve öne çıkan malzemeler
+- Ne zaman tüketileceği ve ambalaj bilgisi
+- Adet seçip sepete ekleme
+- Pencere içinde önceki ve sonraki ürüne geçiş (ok tuşlarıyla da çalışır)
+
+Esc tuşu, kapat düğmesi veya arka plana tıklama pencereyi kapatır; klavye odağı pencerenin içinde kalır. Pencere açıkken çark durur. Tam içindekiler listesi ve besin değerleri için kullanıcı ambalajın arka yüzüne yönlendirilir.
+
 ## Bölümler
 
 1. Hero ve ürün çarkı
