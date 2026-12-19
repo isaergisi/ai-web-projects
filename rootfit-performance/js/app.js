@@ -133,7 +133,10 @@
     const setHover = v => { if (v !== hoverPaused) { hoverPaused = v; schedule(); } };
     stage.addEventListener('mouseover', e => setHover(!!e.target.closest('.item.is-active')));
     stage.addEventListener('mouseleave', () => setHover(false));
-    hero.addEventListener('focusin', () => { focusPaused = true; schedule(); });
+    // pause for keyboard focus only; a mouse click on a control must not stop the flow
+    const isKeyboardFocus = el => { try { return el.matches(':focus-visible'); } catch (e) { return false; } };
+    hero.addEventListener('focusin', e => { focusPaused = isKeyboardFocus(e.target); schedule(); });
+    hero.addEventListener('pointerdown', () => { if (focusPaused) { focusPaused = false; schedule(); } });
     hero.addEventListener('focusout', e => { if (!hero.contains(e.relatedTarget)) { focusPaused = false; schedule(); } });
     document.addEventListener('visibilitychange', schedule);
     hero.addEventListener('keydown', e => {
