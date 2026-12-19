@@ -132,7 +132,7 @@ main>section{scroll-margin-top:var(--head)}
 .chip[aria-pressed="true"]{background:var(--forest);color:var(--cream);box-shadow:none}
 
 /* product grid */
-.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .card{position:relative;display:flex;flex-direction:column;background:var(--white);border-radius:var(--r);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s var(--ease),box-shadow .25s}
 .card:hover{transform:translateY(-2px);box-shadow:0 1px 2px rgba(34,49,31,.06),0 22px 44px -18px rgba(34,49,31,.35)}
 .card-media{position:relative;aspect-ratio:4/3.4;background:var(--tile,var(--mint));display:grid;place-items:center;overflow:hidden;cursor:pointer}
@@ -146,6 +146,11 @@ main>section{scroll-margin-top:var(--head)}
 .promo .art img{position:absolute;filter:drop-shadow(0 14px 14px rgba(0,0,0,.3));transition:transform .5s var(--ease)}
 .promo:hover .art img{transform:scale(1.03)}
 .promo .btn{background:var(--sage);color:var(--forest);min-height:48px}
+@media (min-width:1081px){
+  .promo{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.1fr auto;align-items:center;gap:32px;padding:30px 40px;min-height:230px}
+  .promo h3{font-size:36px}
+  .promo .art{min-height:190px;height:100%}
+}
 .card:hover .card-media img{transform:scale(1.03)}
 .badge{position:absolute;left:14px;top:14px;background:var(--forest);color:var(--cream);font-size:12px;font-weight:800;letter-spacing:.04em;padding:6px 11px;border-radius:999px}
 .card-body{display:flex;flex-direction:column;gap:6px;padding:20px 22px 22px;flex:1}
@@ -167,13 +172,13 @@ main>section{scroll-margin-top:var(--head)}
 
 /* families */
 .families{background:var(--mint)}
-.fam-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
-.fam{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:300px;padding:22px;border-radius:var(--r);background:var(--cream);overflow:hidden;transition:transform .25s var(--ease),box-shadow .25s;text-align:left}
+.fam-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.fam{position:relative;display:flex;flex-direction:column;justify-content:space-between;min-height:250px;padding:22px;border-radius:var(--r);background:var(--cream);overflow:hidden;transition:transform .25s var(--ease),box-shadow .25s;text-align:left}
 .fam:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
-.fam h3{font-size:22px;position:relative;z-index:1}
-.fam span{font-size:14px;color:var(--muted);font-weight:600;position:relative;z-index:1;display:flex;align-items:center;gap:6px}
-.fam img{position:absolute;right:-8%;bottom:-6%;width:78%;filter:drop-shadow(0 14px 14px rgba(34,49,31,.2));transition:transform .5s var(--ease)}
-.fam.wide img{width:110%;right:-18%;bottom:14%;transform:rotate(-8deg)}
+.fam h3{font-size:26px;position:relative;z-index:2;max-width:55%}
+.fam span{font-size:14px;color:var(--forest);font-weight:700;position:relative;z-index:2;display:inline-flex;align-self:flex-start;align-items:center;gap:6px;background:var(--mint);padding:8px 14px;border-radius:999px}
+.fam img{position:absolute;right:4%;bottom:-8%;width:auto;height:88%;max-width:58%;object-fit:contain;object-position:bottom right;filter:drop-shadow(0 14px 14px rgba(34,49,31,.2));transition:transform .5s var(--ease)}
+.fam.wide img{height:auto;width:62%;max-width:none;right:-6%;bottom:16%;transform:rotate(-8deg)}
 .fam img{max-height:70%;object-fit:contain;object-position:bottom right}
 .fam:hover img{transform:scale(1.03)}
 .fam.wide:hover img{transform:rotate(-8deg) scale(1.03)}
@@ -290,9 +295,7 @@ details p{padding:0 22px 20px;color:var(--muted)}
 
 /* responsive */
 @media (max-width:1080px){
-  .fam-grid{grid-template-columns:repeat(3,1fr)}
-  .fam.wide{grid-column:span 2}
-  .fam.wide img{width:62%;right:-4%;bottom:18%}
+  .fam-grid{grid-template-columns:repeat(2,1fr)}
   .grid{grid-template-columns:repeat(2,1fr)}
   .card-media{aspect-ratio:4/3}
   .bundle{grid-template-columns:1fr;min-height:0}
@@ -321,7 +324,9 @@ details p{padding:0 22px 20px;color:var(--muted)}
   .grid{grid-template-columns:1fr}
   .fam-grid{grid-template-columns:1fr 1fr}
   .fam{min-height:220px;padding:18px}
-  .fam.wide img{width:70%;right:-6%;bottom:22%}
+  .fam img{max-width:52%;height:72%}
+  .fam.wide img{width:64%;height:auto;right:-10%;bottom:24%}
+  .fam h3{max-width:none}
   .social-links .btn{width:100%}
   .fam h3{font-size:19px}
   .hero-cta .btn{width:100%}
@@ -385,7 +390,7 @@ details p{padding:0 22px 20px;color:var(--muted)}
         <div class="hero-facts">
           <div><b>15 g</b><span>bar başına protein</span></div>
           <div><b>0 g</b><span>ilave şeker</span></div>
-          <div><b>7</b><span>ürün, tek şehir</span></div>
+          <div><b>9</b><span>ürün, tek şehir</span></div>
         </div>
       </div>
       <div class="hero-art">
@@ -428,9 +433,9 @@ details p{padding:0 22px 20px;color:var(--muted)}
       <div class="sec-head">
         <div>
           <p class="eyebrow">Kategoriler</p>
-          <h2>Beş ürün ailesi</h2>
+          <h2>Altı ürün ailesi</h2>
         </div>
-        <p>Her aile aynı kurala uyar: kısa içerik listesi, ilave şeker yok, Denizli'de üretim.</p>
+        <p>Barlardan içeceklere, her aile aynı kurala uyar: kısa içerik listesi ve Denizli'de üretim.</p>
       </div>
       <div class="fam-grid" id="famGrid"></div>
     </div>
@@ -546,7 +551,8 @@ const CATS = [
   {id:'ezme', name:'Ezmeler'},
   {id:'meyve', name:'Meyve Atıştırmalıkları'},
   {id:'kraker', name:'Krakerler'},
-  {id:'top', name:'Protein Topları'}
+  {id:'top', name:'Protein Topları'},
+  {id:'icecek', name:'İçecekler'}
 ];
 const P = [
   {id:'bar-nar', cat:'bar', name:'Protein Bar Nar & Kakao', w:'50 g', img:'bar-nar-kakao', wide:true, tile:'#F1E3DD', price:64.90, badge:'15 g protein',
@@ -561,12 +567,16 @@ const P = [
    desc:'İnce dilimlenip kurutulmuş cennet elması. Cips çıtırlığında, meyvenin kendi tatlılığıyla.', feats:['Doğal meyve atıştırmalığı','İlave şeker içermez','Koruyucu içermez','Gluten içermez']},
   {id:'cikolatali', cat:'meyve', name:'Bitter Çikolata Kaplı Cennet Elması', w:'80 g', img:'cennet-elmasi-cikolatali', tile:'#EEDFD0', price:229.90, badge:'Bitter çikolata',
    desc:'Kurutulmuş cennet elması çubukları bitter çikolatayla kaplandı. Kahvenin yanına tam ölçü.', feats:['Gerçek meyve','Bitter çikolata','Meyve atıştırmalığı']},
-  {id:'top', cat:'top', name:'Ceviz & Fındık Protein Topları', w:'6 adet · 120 g', img:'protein-toplari', tile:'#E9DFD3', price:149.90, badge:'Yüksek protein',
-   desc:'Ceviz ve fındıkla yuvarlanmış altı protein topu. Pratik, doyurucu, enerji verici.', feats:['Yüksek protein','Doğal içerik','İlave şeker içermez','6 adet']}
+  {id:'top', cat:'top', name:'Ceviz & Fındık Protein Topları', w:'6 adet · 120 g', img:'protein-toplari', tile:'#E9DFD3', price:149.90, badge:'12 g protein',
+   desc:'Ceviz ve fındıkla yuvarlanmış altı protein topu. Pratik, doyurucu, enerji verici.', feats:['12 g protein','Yüksek protein','Doğal içerik','İlave şeker içermez','Koruyucu içermez','Gluten içermez','6 adet']},
+  {id:'smoothie', cat:'icecek', name:'Proteinli Cennet Elması Smoothie', w:'250 ml · şişe', img:'cennet-elmasi-smoothie', tile:'#F4DCC4', price:89.90, badge:'Yeni · 12 g protein',
+   desc:'Cennet elması ve protein tek şişede. Soğuk iç; antrenman sonrası ya da kahvaltıda.', feats:['12 g protein','Doğal içerik','İlave şeker içermez']},
+  {id:'glow', cat:'icecek', name:'Glow Üzüm Shot · 7’li Kutu', w:'7 şişe · ahşap kutu', img:'glow-uzum-shot', wide:true, tile:'#E8DCE3', price:449.90, badge:'Yeni · Hediyelik',
+   desc:'Yedi şişe, ROOTFIT harfleriyle dizili. Haftanın her günü için bir üzüm shot; ahşap kutusuyla hediyelik.', feats:['Üzüm shot','7 şişe','Ahşap hediye kutusu']}
 ];
 const B = [
-  {id:'kutu-tanisma', name:'Tanışma Kutusu', w:'7 ürün, her birinden 1 adet', price:949.00, old:1089.30, save:'%13 indirim',
-   desc:'Rootfit\'in tamamını tek kutuda dene: iki bar, ezme, kraker, iki cennet elması ve protein topları.', imgs:['zeytin-ezmesi','zeytinli-kraker','bar-nar-kakao']},
+  {id:'kutu-tanisma', name:'Tanışma Kutusu', w:'7 atıştırmalık, her birinden 1 adet', price:949.00, old:1089.30, save:'%13 indirim',
+   desc:'Atıştırmalıkların hepsini tek kutuda dene: iki bar, ezme, kraker, iki cennet elması ve protein topları.', imgs:['zeytin-ezmesi','zeytinli-kraker','bar-nar-kakao']},
   {id:'kutu-bar', name:'12\'li Bar Kutusu', w:'6 Nar & Kakao + 6 Üzüm & Kakao', price:699.00, old:778.80, save:'%10 indirim',
    desc:'Haftanın her günü için bir bar, iki tat. Bar başına 58,25 TL.', imgs:['bar-uzum-kakao','bar-nar-kakao']}
 ];
@@ -604,7 +614,7 @@ function renderGrid(){
       </div>
     </article>`).join('') + (active==='all' ? `
     <article class="promo">
-      <div><span class="save" style="margin:0 0 12px">%13 indirim</span><h3>Tanışma Kutusu</h3><p>7 ürünün hepsi tek kutuda, 949 TL.</p></div>
+      <div><span class="save" style="margin:0 0 12px">%13 indirim</span><h3>Tanışma Kutusu</h3><p>7 atıştırmalığın hepsi tek kutuda, 949 TL. İçecekler ayrıca.</p></div>
       <div class="art" aria-hidden="true"><img src="img/zeytin-ezmesi.webp" alt="" style="width:52%;left:4%;top:0"><img src="img/bar-nar-kakao.webp" alt="" style="width:74%;right:0;bottom:6%;transform:rotate(-8deg)"></div>
       <a href="#kutular" class="btn">Kutuyu incele ${ic.arrow}</a>
     </article>` : '');
@@ -614,7 +624,7 @@ filters.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)setC
 renderGrid();
 
 /* families */
-const famImg={bar:'bar-nar-kakao',ezme:'zeytin-ezmesi',meyve:'cennet-elmasi-cipsi',kraker:'zeytinli-kraker',top:'protein-toplari'};
+const famImg={bar:'bar-nar-kakao',ezme:'zeytin-ezmesi',meyve:'cennet-elmasi-cipsi',kraker:'zeytinli-kraker',top:'protein-toplari',icecek:'cennet-elmasi-smoothie'};
 document.getElementById('famGrid').innerHTML = CATS.slice(1).map(c=>{
   const n=P.filter(p=>p.cat===c.id).length;
   return `<button class="fam ${c.id==='bar'?'wide':''}" data-fam="${c.id}"><div><h3>${c.name}</h3></div><span>${n} ürün ${ic.arrow}</span><img src="img/${famImg[c.id]}.webp" alt=""></button>`}).join('');

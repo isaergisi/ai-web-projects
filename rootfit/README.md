@@ -21,10 +21,12 @@ Fiyatlar, Aralık 2026'da Türkiye'deki muadil ürünlerin online satış fiyatl
 | Kurutulmuş Cennet Elması Cipsi | 70 g | 189,90 TL | freeze-dry cennet hurması cipsi 25 g ~250 TL |
 | Bitter Çikolata Kaplı Cennet Elması | 80 g | 229,90 TL | çikolata kaplı premium meyve atıştırmalıkları |
 | Ceviz & Fındık Protein Topları | 120 g (6 adet) | 149,90 TL | protein topları 80 g ~61 TL |
+| Proteinli Cennet Elması Smoothie | 250 ml | 89,90 TL | 250–500 ml proteinli içecekler şişe başına ~90–120 TL |
+| Glow Üzüm Shot (7'li ahşap kutu) | 7 şişe | 449,90 TL | 7'li shot paketleri ~229–499 TL |
 
 **Kutular (paket kampanyası)**
 
-- Tanışma Kutusu: 7 ürünün hepsinden 1 adet. 949 TL (tek tek 1.089,30 TL, %13 indirim)
+- Tanışma Kutusu: 7 atıştırmalığın hepsinden 1 adet (içecekler hariç). 949 TL (tek tek 1.089,30 TL, %13 indirim)
 - 12'li Bar Kutusu: 6 Nar & Kakao ve 6 Üzüm & Kakao. 699 TL (tek tek 778,80 TL, %10 indirim)
 
 Kargo: 500 TL ve üzeri ücretsiz, altında 49,90 TL.
@@ -36,8 +38,8 @@ Sayfa düzeni Barebells'in (barebells.com) ana sayfa kurgusundan esinlenmiştir:
 1. Üst menü ve sepet
 2. Hero: büyük ürün görseli, ana mesaj ("Lezzet kökten gelir.") ve öne çıkan değerler
 3. Ürün özellikleri şeridi
-4. Kategoriye göre filtrelenebilir ürün mağazası
-5. Ürün aileleri (kategori kartları)
+4. Kategoriye göre filtrelenebilir ürün mağazası (9 ürün)
+5. Ürün aileleri (6 kategori kartı: barlar, ezmeler, meyve atıştırmalıkları, krakerler, protein topları, içecekler)
 6. Denizli ve marka hikayesi
 7. Avantajlı kutular
 8. Sıkça sorulan sorular
