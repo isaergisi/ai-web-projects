@@ -151,6 +151,107 @@ svg{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-lin
 @keyframes enter{from{opacity:0;transform:translateY(40px)}}
 @keyframes wheelIn{from{opacity:0;transform:rotate(calc(var(--pos) * -360deg / var(--n) + 40deg))}}
 
+
+/* 4b. Christmas intro ------------------------------------ */
+.xmas{position:relative;min-height:100svh;min-height:max(100svh,720px);overflow:hidden;isolation:isolate;
+  display:flex;flex-direction:column;align-items:center;padding:calc(var(--head) + 18px) var(--pad) 70px;
+  background:radial-gradient(60% 55% at 50% 58%,#FFFDF7 0,#F6F3EA 55%,#E6EEDF 100%)}
+.xmas-snow,.burst{position:absolute;inset:0;z-index:3;pointer-events:none}
+.burst{z-index:6}
+.xmas-head{text-align:center;position:relative;z-index:2}
+.xmas-head .kicker{color:#A51F31}
+.xmas-title{font-weight:400;line-height:1.08;margin-top:6px;padding-top:.08em;color:var(--ink)}
+.xmas-title span{font-family:var(--display);text-transform:uppercase;font-size:clamp(40px,5vw,74px);letter-spacing:.005em}
+.xmas-title em{font-family:var(--serif);font-style:italic;font-weight:500;font-size:clamp(38px,4.6vw,68px);color:#A51F31;letter-spacing:-.02em}
+.tree-box{position:relative;z-index:2;height:clamp(440px,calc(100svh - 250px),800px);aspect-ratio:3/4;margin-top:4px}
+.tree-box > svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;stroke:none}
+.gift-box{stroke:none}
+.tw{animation:twinkle 2.6s ease-in-out infinite alternate}
+@keyframes twinkle{0%{opacity:.25}100%{opacity:1}}
+.bow{filter:drop-shadow(0 6px 6px rgba(80,10,20,.3))}
+.orn{position:absolute;transform:translate(-50%,-50%) rotate(var(--r));transform-origin:50% 0;cursor:pointer;z-index:2;
+  animation:sway 4.2s ease-in-out infinite;animation-delay:var(--d);transition:filter .3s}
+.orn img{width:100%;height:auto;filter:drop-shadow(0 12px 10px rgba(16,30,20,.38)) drop-shadow(0 2px 3px rgba(16,30,20,.25));transition:transform .35s var(--ease)}
+.orn:hover{z-index:4}
+.orn:hover img,.orn.is-picked img{transform:scale(1.12)}
+.orn.is-picked{z-index:4}
+.orn:focus-visible{outline:3px solid #A51F31;outline-offset:4px}
+@keyframes sway{0%,100%{transform:translate(-50%,-50%) rotate(var(--r))}50%{transform:translate(-50%,-50%) rotate(calc(var(--r) + 3deg))}}
+.orn-pop{position:absolute;z-index:5;top:var(--py,40%);width:min(340px,82vw);display:grid;grid-template-columns:96px 1fr;gap:14px;padding:16px;border-radius:24px;background:var(--paper);
+  box-shadow:0 30px 70px -24px rgba(16,30,20,.5),0 0 0 1px var(--line);transform:translateY(-50%) scale(.94);opacity:0;transition:opacity .25s,transform .35s var(--ease)}
+.orn-pop.right{left:calc(100% - 18px)}
+.orn-pop.left{right:calc(100% - 18px)}
+.orn-pop.on{opacity:1;transform:translateY(-50%) scale(1)}
+.pop-img{background:var(--halo);border-radius:16px;display:grid;place-items:center;padding:10px;min-height:120px}
+.pop-img img{max-height:110px;width:auto;filter:drop-shadow(0 8px 8px rgba(16,30,20,.3))}
+.pop-body{padding-right:26px}
+.pop-cat{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent,var(--moss))}
+.orn-pop h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:22px;line-height:1.12;margin:4px 0 6px}
+.pop-desc{font-size:13px;color:var(--muted);line-height:1.45}
+.pop-buy{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;flex-wrap:wrap}
+.pop-price{font-family:var(--display);font-size:22px}
+.pop-add{min-height:44px;padding:0 16px;font-size:13px}
+.pop-more{display:inline-flex;align-items:center;gap:6px;min-height:40px;margin-top:6px;font-weight:800;font-size:13px}
+.pop-more svg{width:16px;height:16px;transition:transform .3s var(--ease)}
+.pop-more:hover svg{transform:translateX(4px)}
+.pop-x{position:absolute;top:10px;right:10px;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:var(--bg);transition:background .2s}
+.pop-x:hover{background:var(--lime)}
+.pop-x svg{width:16px;height:16px}
+.xmas-hint{position:relative;z-index:2;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 12px;margin-top:6px;font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.xmas-hint i{color:#A51F31;font-style:normal}
+.xmas .scroll-cue{z-index:4}
+.xmas.pop-open .tree-box{z-index:5}
+/* falling gift */
+.gift-layer{position:absolute;inset:0;z-index:4;pointer-events:none}
+.gift{position:absolute;top:-130px;pointer-events:auto;display:flex;flex-direction:column;align-items:center;cursor:pointer;
+  animation:giftFall var(--dur,10s) linear forwards}
+.gift > *{animation:giftSway 2.4s ease-in-out infinite alternate}
+.gift:hover .gift-box{transform:scale(1.12)}
+.gift-tag{display:block;background:#A51F31;color:#FFF6E6;font-size:10px;font-weight:800;letter-spacing:.08em;line-height:1.2;text-align:center;padding:8px 12px;border-radius:14px;box-shadow:0 10px 20px -8px rgba(120,15,30,.6);white-space:nowrap}
+.gift-tag b{display:block;font-family:var(--display);font-weight:400;font-size:20px;letter-spacing:.02em;color:#FFE08A}
+.gift-string{display:block;width:1.5px;height:16px;background:#7A1220}
+.gift-box{width:54px;height:54px;filter:drop-shadow(0 8px 8px rgba(16,30,20,.35));transition:transform .25s var(--ease)}
+.gift.caught{animation:none;opacity:0;transition:opacity .3s}
+.gift.still{top:auto;bottom:90px;right:6%;animation:none}
+.gift.still > *{animation:none}
+@keyframes giftFall{to{transform:translateY(var(--fall,900px))}}
+@keyframes giftSway{from{transform:rotate(-6deg) translateX(-10px)}to{transform:rotate(6deg) translateX(10px)}}
+/* coupon card */
+.coupon{position:absolute;z-index:7;left:50%;top:50%;width:min(420px,calc(100% - 32px));transform:translate(-50%,-46%) scale(.92);opacity:0;
+  background:var(--paper);border-radius:28px;padding:30px 28px 26px;text-align:center;box-shadow:0 40px 90px -30px rgba(16,30,20,.6),0 0 0 1px var(--line);
+  transition:opacity .3s,transform .45s var(--swing)}
+.coupon.on{opacity:1;transform:translate(-50%,-50%) scale(1)}
+.coupon::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:6px;background:repeating-linear-gradient(-45deg,#C8283B 0 12px,#FFFDF8 12px 24px);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.cp-kicker{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#A51F31}
+.coupon h3{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(30px,4vw,40px);line-height:1.1;margin:8px 0 14px}
+.coupon h3 span{color:#A51F31}
+.cp-code{display:inline-flex;align-items:center;gap:12px;padding:10px 12px 10px 18px;border-radius:999px;border:2px dashed #A51F31;margin-bottom:12px}
+.cp-code span{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.cp-code b{font-family:var(--display);font-weight:400;font-size:24px;letter-spacing:.06em;background:#A51F31;color:#FFF6E6;padding:2px 14px;border-radius:999px}
+.cp-text{color:var(--muted);font-size:14px;margin-bottom:18px}
+.sum.disc{color:#A51F31;font-weight:700}
+.sum.disc b{font-weight:800;letter-spacing:.04em}
+@media (max-width:860px){
+  .tree-box{height:auto;width:min(94vw,520px)}
+  .orn-pop,.orn-pop.left,.orn-pop.right{left:50%;right:auto;top:auto;bottom:-8px;width:min(360px,92vw);transform:translate(-50%,10px) scale(.96)}
+  .orn-pop.on{transform:translate(-50%,0) scale(1)}
+  .xmas{padding-bottom:56px}
+}
+@media (max-width:560px){
+  .orn-pop{grid-template-columns:76px 1fr;padding:14px}
+  .pop-img{min-height:96px}.pop-img img{max-height:88px}
+  .xmas-hint{font-size:11px;flex-direction:column;align-items:center}
+  .xmas-hint i{display:none}
+  .xmas-title span,.xmas-title em{display:block}
+  .xmas-title em{margin-top:-.1em}
+  .gift-box{width:44px;height:44px}
+  .gift-tag{font-size:9px;padding:6px 10px}.gift-tag b{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){
+  .orn,.tw{animation:none}
+}
+
 /* 5. Band ------------------------------------------------ */
 .band{background:var(--ink);color:var(--lime);overflow:hidden;padding:18px 0;border-block:1px solid var(--ink)}
 .band-track{display:flex;gap:56px;width:max-content;animation:band 34s linear infinite}

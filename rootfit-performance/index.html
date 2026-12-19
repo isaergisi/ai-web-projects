@@ -13,7 +13,7 @@
 <link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/bar-nar-kakao.webp" as="image">
-<link rel="stylesheet" href="css/style.css?v=20261219">
+<link rel="stylesheet" href="css/style.css?v=20261219d">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -39,6 +39,23 @@
 </header>
 
 <main id="main">
+
+<!-- ============ CHRISTMAS INTRO ============ -->
+<section class="xmas" id="yilbasi" aria-labelledby="xmasTitle">
+  <canvas class="xmas-snow" id="snow" aria-hidden="true"></canvas>
+  <div class="xmas-head" data-enter>
+    <p class="kicker">Yılbaşına özel</p>
+    <h2 class="xmas-title" id="xmasTitle"><span>Hak ettiğim</span> <em>yılbaşı ağacı:</em></h2>
+  </div>
+  <div class="tree-box" id="treeBox">
+    <svg id="treeSvg" viewBox="0 0 600 800" role="img" aria-label="Rootfit ürünleriyle süslenmiş yılbaşı ağacı"></svg>
+    <div class="orn-pop" id="ornPop" role="dialog" aria-labelledby="popName" hidden></div>
+  </div>
+  <p class="xmas-hint"><span>Ağaçtan bir ürün seç</span><i aria-hidden="true">·</i><span>Düşen hediye paketini yakala</span></p>
+  <div class="gift-layer" id="giftLayer"></div>
+  <div class="coupon" id="coupon" role="dialog" aria-labelledby="cpTitle" hidden></div>
+  <a href="#hero" class="scroll-cue" aria-label="Ürün çarkına in"><span>Kaydır</span><i></i></a>
+</section>
 
 <!-- ============ HERO + PRODUCT WHEEL ============ -->
 <section class="hero" id="hero" aria-roledescription="carousel" aria-label="Öne çıkan ürünler">
@@ -328,7 +345,8 @@
 </aside>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="js/products.js?v=20261219"></script>
-<script src="js/app.js?v=20261219"></script>
+<script src="js/products.js?v=20261219d"></script>
+<script src="js/app.js?v=20261219d"></script>
+<script src="js/xmas.js?v=20261219d"></script>
 </body>
 </html>

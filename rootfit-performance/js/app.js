@@ -269,6 +269,13 @@
     const FREE = 500, SHIP = 49.90;
     let cart = {};
     try { cart = JSON.parse(localStorage.getItem('rootfit-perf-cart') || '{}') || {}; } catch (e) { cart = {}; }
+    const coupon = () => { try { return localStorage.getItem('rootfit-coupon') === 'ROOTFIT25'; } catch (e) { return !!window.__rootfitCoupon; } };
+    const couponUsed = () => { try { return localStorage.getItem('rootfit-coupon-used') === '1'; } catch (e) { return false; } };
+    function claimCoupon() {
+      if (couponUsed()) return 'used';
+      try { localStorage.setItem('rootfit-coupon', 'ROOTFIT25'); } catch (e) { window.__rootfitCoupon = true; }
+      render(); return 'ok';
+    }
     const save = () => { try { localStorage.setItem('rootfit-perf-cart', JSON.stringify(cart)); } catch (e) {} };
     const find = id => P.find(p => p.id === id);
     const count = () => Object.values(cart).reduce((a, b) => a + b, 0);
@@ -281,6 +288,7 @@
       openBtn.setAttribute('aria-label', `Sepeti aç, ${count()} ürün`);
       if (bump) { cnt.classList.remove('bump'); void cnt.offsetWidth; cnt.classList.add('bump'); }
       const ids = Object.keys(cart).filter(find), s = sub(), fee = s === 0 || s >= FREE ? 0 : SHIP;
+      const disc = coupon() ? Math.round(s * 0.25 * 100) / 100 : 0;   // first-order Christmas coupon
       $('#lines').innerHTML = ids.length ? ids.map(id => { const p = find(id); return `
         <div class="cline">
           <div class="cline-img" style="background:${p.halo}"><img src="img/${p.img}.webp" alt=""></div>
@@ -293,7 +301,8 @@
       $('#drawerFoot').innerHTML = ids.length ? `
         <div class="sum"><span>Ara toplam</span><span>${TL(s)}</span></div>
         <div class="sum"><span>Kargo ${s < FREE ? `<small>(${TL(FREE - s)} sonra ücretsiz)</small>` : ''}</span><span>${fee ? TL(fee) : 'Ücretsiz'}</span></div>
-        <div class="sum total"><span>Toplam</span><span>${TL(s + fee)}</span></div>
+        ${disc ? `<div class="sum disc"><span>İlk alışveriş indirimi <b>ROOTFIT25</b></span><span>−${TL(disc)}</span></div>` : ''}
+        <div class="sum total"><span>Toplam</span><span>${TL(s - disc + fee)}</span></div>
         <button class="btn btn-ink" id="checkout">Siparişi tamamla</button>`
         : `<button class="btn btn-ink" data-close>Alışverişe dön</button>`;
     }
@@ -321,12 +330,13 @@
       if (q) { const id = q.dataset.q, v = cart[id] + +q.dataset.d; if (v <= 0) delete cart[id]; else cart[id] = v; save(); render(); return; }
       if (e.target.closest('[data-close]')) close();
       if (e.target.closest('#checkout')) {
+        if (coupon()) { try { localStorage.removeItem('rootfit-coupon'); localStorage.setItem('rootfit-coupon-used', '1'); } catch (e) { window.__rootfitCoupon = false; } }
         cart = {}; save(); render();
         $('#lines').innerHTML = `<div class="empty"><b>Teşekkürler!</b><p>Demo sipariş oluşturuldu: RF-${Math.floor(100000 + Math.random() * 900000)}.<br>Bu bir dönem projesi, ödeme alınmaz.</p></div>`;
       }
     });
     render();
-    return { add, open };
+    return { add, open, claimCoupon, hasCoupon: coupon };
   })();
 
   /* =======================================================
@@ -439,4 +449,6 @@
     msg.textContent = ok ? 'Teşekkürler! (Demo: adres kaydedilmedi.)' : 'Geçerli bir e-posta adresi yaz.';
     if (ok) inp.value = '';
   });
+  // shared with the Christmas tree component (js/xmas.js)
+  window.Rootfit = { P, Wheel, Cart, openHeroDetail: () => HeroDetail.open() };
 })();

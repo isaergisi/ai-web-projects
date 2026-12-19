@@ -26,6 +26,7 @@ Ayrı bir pencere ya da yeni sayfa yoktur; detaylar tıklanan yerin içinde aç�
 
 ## Bölümler
 
+0. **Yılbaşı girişi (Aralık kampanyası):** site açılınca ilk ekranda SVG ile çizilmiş, ışıkları yanıp sönen ve kırmızı kadife fiyonklu bir yılbaşı ağacı var. 9 ürün ağaca süs gibi asılı; her biri tıklanabilir ve küçük bir ürün kartı açar (sepete ekle, tüm özellikleri gör → çarka iner ve detayı açar). Yukarıdan baston şekerler kar gibi yağar; arada "İLK ALIŞVERİŞTE %25 İNDİRİM" balonlu minik bir hediye paketi düşer. Pakete tıklayınca ROOTFIT25 kodu çıkar ve indirim sepette ilk siparişe otomatik uygulanır. Animasyon yalnızca bölüm ekrandayken çalışır; "hareketi azalt" ayarında şekerler durur, hediye sabit durur.
 1. Hero ve ürün çarkı
 2. Dalından sofraya: üç fotoğraflı durak. **Dalından** (üzüm, cennet elması ve zeytin hasadı), **Üretim** (zeytin ezmesi dolumu, bar paketleme hattı), **Sofrada** (kahvaltı, spor çantası, antrenman sonrası smoothie). Fotoğraflar kaydırınca çerçeveden açılarak gelir.
 3. Kayan özellik şeridi
@@ -60,7 +61,8 @@ rootfit-performance/
 ├── index.html        # semantik HTML iskeleti
 ├── css/style.css     # tasarım değişkenleri, bileşenler, responsive kurallar
 ├── js/products.js    # ürün kataloğu (ad, açıklama, değerler, fiyat, renkler)
-├── js/app.js         # çark, öne çıkanlar, sepet, kaydırma efektleri, menü, form
+├── js/app.js         # çark, öne çıkanlar, sepet (kupon dahil), kaydırma efektleri, menü, form
+├── js/xmas.js        # yılbaşı ağacı, süs ürünler, yağan şekerler, hediye ve kupon
 ├── img/              # şeffaf arka planlı ürün görselleri (WebP)
 └── fonts/            # Anton, Fraunces, Manrope (SIL Open Font License)
 ```
