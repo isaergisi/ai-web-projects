@@ -27,14 +27,15 @@ Ayrı bir pencere ya da yeni sayfa yoktur; detaylar tıklanan yerin içinde aç�
 ## Bölümler
 
 1. Hero ve ürün çarkı
-2. Kayan özellik şeridi
-3. Öne çıkanlar: ürün kartları ve sepete ekleme
-4. Felsefemiz: sayfa kaydıkça kelime kelime aydınlanan manifesto
-5. Neden Rootfit: etiketlerdeki protein değerleri (beş ürün, animasyonlu çubuklar), ilave şeker yok, koruyucu yok, glutensiz, yüksek lif
-6. Performans: antrenman öncesi, sırası ve sonrası; kaydırmayla dolan zaman çizgisi ve sayaçlar
-7. Yorumlar: lansman öncesi **örnek** yorumlar, sayfada da örnek olarak etiketli
-8. Bülten: demo abonelik formu
-9. Footer
+2. Dalından sofraya: üç fotoğraflı durak. **Dalından** (üzüm, cennet elması ve zeytin hasadı), **Üretim** (zeytin ezmesi dolumu, bar paketleme hattı), **Sofrada** (kahvaltı, spor çantası, antrenman sonrası smoothie). Fotoğraflar kaydırınca çerçeveden açılarak gelir.
+3. Kayan özellik şeridi
+4. Öne çıkanlar: ürün kartları ve sepete ekleme
+5. Felsefemiz: sayfa kaydıkça kelime kelime aydınlanan manifesto
+6. Neden Rootfit: etiketlerdeki protein değerleri (beş ürün, animasyonlu çubuklar), ilave şeker yok, koruyucu yok, glutensiz, yüksek lif
+7. Performans: antrenman öncesi, sırası ve sonrası; kaydırmayla dolan zaman çizgisi ve sayaçlar
+8. Yorumlar: lansman öncesi **örnek** yorumlar, sayfada da örnek olarak etiketli
+9. Bülten: demo abonelik formu
+10. Footer
 
 ## Fiyatlar
 

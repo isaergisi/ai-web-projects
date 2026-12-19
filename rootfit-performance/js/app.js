@@ -378,7 +378,7 @@
     if (!e.isIntersecting) return;
     e.target.classList.add('in'); io.unobserve(e.target);
   }), { rootMargin: '0px 0px -10% 0px', threshold: .1 });
-  document.querySelectorAll('[data-reveal]').forEach(el => io.observe(el));
+  document.querySelectorAll('[data-reveal],[data-photo]').forEach(el => io.observe(el));
 
   // protein meter
   const meter = $('#meter');

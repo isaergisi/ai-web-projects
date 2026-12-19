@@ -13,7 +13,7 @@
 <link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="img/bar-nar-kakao.webp" as="image">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=20261219">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
@@ -87,7 +87,78 @@
     </div>
   </div>
 
-  <a href="#urunler" class="scroll-cue" aria-label="Ürünlere in"><span>Kaydır</span><i></i></a>
+  <a href="#hikaye" class="scroll-cue" aria-label="Hikâyemize in"><span>Kaydır</span><i></i></a>
+</section>
+
+<!-- ============ JOURNEY: FIELD → FACTORY → TABLE ============ -->
+<section class="journey" id="hikaye" aria-labelledby="hikayeTitle">
+  <div class="wrap j-intro" data-reveal>
+    <p class="kicker">Dalından sofraya</p>
+    <h2 class="display" id="hikayeTitle">Üç durak,<br>tek şehir.</h2>
+    <ol class="j-steps">
+      <li><a href="#dalindan"><b>01</b>Dalından</a></li>
+      <li><a href="#uretim"><b>02</b>Üretim</a></li>
+      <li><a href="#sofrada"><b>03</b>Sofrada</a></li>
+    </ol>
+  </div>
+
+  <!-- 01 · harvest -->
+  <article class="chapter ch-field" id="dalindan">
+    <div class="wrap ch-grid">
+      <div class="ch-text" data-reveal>
+        <span class="ch-num" aria-hidden="true">01</span>
+        <p class="kicker">Dalından</p>
+        <h3>Denizli'nin bağından, bahçesinden.</h3>
+        <p>Rootfit'in hikâyesi fabrikada değil, toprakta başlıyor. Üzüm bağdan, cennet elması ağacından, zeytin dalından elle toplanıyor. Hepsi Denizli'de yetişiyor, hepsi Denizli'de işleniyor.</p>
+        <p>Doğallıktan yanayız: meyvenin tadını değiştirmiyoruz, yanına yalnızca protein ekliyoruz. İlave şeker de koruyucu da yok.</p>
+        <ul class="ch-tags"><li>Üzüm</li><li>Cennet elması</li><li>Zeytin</li></ul>
+      </div>
+      <div class="ch-photos mosaic">
+        <figure class="ph ph-big" data-photo><img src="img/hasat-uzum.webp" alt="Bağda üzüm salkımı makasla dalından kesiliyor, kasada toplanmış üzümler" width="1400" height="933" loading="lazy"></figure>
+        <figure class="ph" data-photo><img src="img/hasat-cennet-elmasi.webp" alt="Eldivenli eller cennet elmasını ağacından topluyor" width="1400" height="933" loading="lazy"></figure>
+        <figure class="ph" data-photo><img src="img/hasat-zeytin.webp" alt="Zeytin bahçesinde zeytinler dalından sepete toplanıyor" width="1400" height="933" loading="lazy"></figure>
+      </div>
+    </div>
+  </article>
+
+  <!-- 02 · production -->
+  <article class="chapter ch-factory" id="uretim">
+    <div class="wrap ch-grid reverse">
+      <div class="ch-text" data-reveal>
+        <span class="ch-num" aria-hidden="true">02</span>
+        <p class="kicker">Üretim</p>
+        <h3>Hasattan banta, aynı şehirde.</h3>
+        <p>Toplanan meyve ve zeytin uzun yollara çıkmadan Denizli'deki üretim hattımıza geliyor. Zeytin ezmeye dönüşüp kavanoza doluyor; nar, üzüm ve kakao bara dönüşüp paketleniyor.</p>
+        <ol class="ch-flow">
+          <li><b>Hasat</b><span>Meyve ve zeytin olgunlaşınca toplanır.</span></li>
+          <li><b>İşleme</b><span>Tarif, ilave şeker ve koruyucu olmadan hazırlanır.</span></li>
+          <li><b>Dolum ve paketleme</b><span>Kavanoza, poşete ve bar ambalajına girer.</span></li>
+        </ol>
+      </div>
+      <div class="ch-photos duo">
+        <figure class="ph ph-tall" data-photo><img src="img/uretim-ezme.webp" alt="Proteinli zeytin ezmesi üretim hattında kavanozlara dolduruluyor" width="1400" height="933" loading="lazy"></figure>
+        <figure class="ph" data-photo><img src="img/uretim-bar.webp" alt="Üzüm ve kakao protein barları paketleme bandında ilerliyor" width="1400" height="788" loading="lazy"></figure>
+      </div>
+    </div>
+  </article>
+
+  <!-- 03 · on the table -->
+  <article class="chapter ch-table" id="sofrada">
+    <div class="wrap ch-grid">
+      <div class="ch-text" data-reveal>
+        <span class="ch-num" aria-hidden="true">03</span>
+        <p class="kicker">Sofrada</p>
+        <h3>Kahvaltıdan antrenmana.</h3>
+        <p>Sabah zeytin ezmesi tam tahıllı ekmeğin üstünde, gün içinde protein bar spor çantasında, antrenmandan sonra cennet elması smoothie elinde. Dalından koparılan meyve, günün her anında yanında.</p>
+        <a href="#urunler" class="btn btn-ink">Ürünleri keşfet <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="ch-photos mosaic table">
+        <figure class="ph ph-big" data-photo><img src="img/kullanim-kahvalti.webp" alt="Kahvaltı sofrasında proteinli zeytin ezmesi tam tahıllı ekmeğe sürülüyor" width="1400" height="933" loading="lazy"></figure>
+        <figure class="ph" data-photo><img src="img/kullanim-bar.webp" alt="Spor çantasında Nar ve Kakao ile Üzüm ve Kakao protein barları" width="1400" height="933" loading="lazy"></figure>
+        <figure class="ph" data-photo><img src="img/kullanim-smoothie.webp" alt="Spor salonunda antrenman sonrası proteinli cennet elması smoothie içen sporcu" width="1400" height="933" loading="lazy"></figure>
+      </div>
+    </div>
+  </article>
 </section>
 
 <!-- ============ BAND ============ -->
@@ -257,7 +328,7 @@
 </aside>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="js/products.js"></script>
-<script src="js/app.js"></script>
+<script src="js/products.js?v=20261219"></script>
+<script src="js/app.js?v=20261219"></script>
 </body>
 </html>
