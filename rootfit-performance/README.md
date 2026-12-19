@@ -6,7 +6,7 @@ Rootfit markasının ikinci, editoryal tarzdaki tasarımı. Rootfit, ürünleri 
 
 ## İmza öğe: dönen ürün çarkı
 
-Hero bölümünün ortasında, görünmeyen büyük bir çemberin çevresine dizilmiş yedi ürün var.
+Hero bölümünün ortasında, görünmeyen büyük bir çemberin çevresine dizilmiş dokuz ürün var.
 
 - Her ürün `rotate(calc(var(--i) * 360deg / var(--n))) translateY(calc(var(--r) * -1))` ile çemberin üzerine yerleşir.
 - Çark `rotate(calc(var(--pos) * -360deg / var(--n)))` ile döner, sıradaki ürün tepeye gelir. Hafif taşan bir easing eğrisi ürünlere sarkaç gibi salınım verir.
@@ -16,17 +16,13 @@ Hero bölümünün ortasında, görünmeyen büyük bir çemberin çevresine diz
 - "Hareketi azalt" ayarı açık olan cihazlarda otomatik dönüş kapalı başlar.
 - Three.js veya WebGL yoktur; yalnızca CSS transform ve sade JavaScript kullanılır.
 
-## Ürün detay penceresi
+## Ürün özellikleri: sayfanın içinde açılır
 
-Öndeki ürüne, "Ürün detayları" bağlantısına veya mağazadaki herhangi bir karta tıklayınca açılır. Pencerede şunlar var:
+Ayrı bir pencere ya da yeni sayfa yoktur; detaylar tıklanan yerin içinde açılır.
 
-- Kategori, tat, açıklama ve öne çıkan değerler
-- Ambalajda yazan ibareler ve öne çıkan malzemeler
-- Ne zaman tüketileceği ve ambalaj bilgisi
-- Adet seçip sepete ekleme
-- Pencere içinde önceki ve sonraki ürüne geçiş (ok tuşlarıyla da çalışır)
-
-Esc tuşu, kapat düğmesi veya arka plana tıklama pencereyi kapatır; klavye odağı pencerenin içinde kalır. Pencere açıkken çark durur. Tam içindekiler listesi ve besin değerleri için kullanıcı ambalajın arka yüzüne yönlendirilir.
+- **Hero:** çarktaki herhangi bir ürüne (veya "Ürün özellikleri" bağlantısına) tıklanınca çark sola kayar, başlık çekilir ve ürünün özellikleri sağda açılan panelde görünür. Panel açıkken ileri ve geri düğmeleri paneli de günceller. "Çarka dön" veya Esc ile kapanır. Telefonda panel çarkın hemen altında açılır.
+- **Mağaza:** bir karta tıklanınca o kartın satırının hemen altında, kartı gösteren bir okla birlikte detay alanı açılır. Başka karta tıklanınca alan o karta taşınır, aynı karta tekrar tıklanınca kapanır.
+- İçerik: kategori ve tat, açıklama, öne çıkan değerler, ambalajda yazan ibareler, öne çıkan malzemeler, ne zaman tüketileceği, ambalaj bilgisi; adet seçip sepete ekleme. Tam içindekiler listesi ve besin değerleri için ambalajın arka yüzüne yönlendirilir.
 
 ## Bölümler
 
@@ -34,7 +30,7 @@ Esc tuşu, kapat düğmesi veya arka plana tıklama pencereyi kapatır; klavye o
 2. Kayan özellik şeridi
 3. Öne çıkanlar: ürün kartları ve sepete ekleme
 4. Felsefemiz: sayfa kaydıkça kelime kelime aydınlanan manifesto
-5. Neden Rootfit: etiketlerdeki protein değerleri (animasyonlu çubuklar), ilave şeker yok, koruyucu yok, glutensiz, yüksek lif
+5. Neden Rootfit: etiketlerdeki protein değerleri (beş ürün, animasyonlu çubuklar), ilave şeker yok, koruyucu yok, glutensiz, yüksek lif
 6. Performans: antrenman öncesi, sırası ve sonrası; kaydırmayla dolan zaman çizgisi ve sayaçlar
 7. Yorumlar: lansman öncesi **örnek** yorumlar, sayfada da örnek olarak etiketli
 8. Bülten: demo abonelik formu
@@ -42,7 +38,7 @@ Esc tuşu, kapat düğmesi veya arka plana tıklama pencereyi kapatır; klavye o
 
 ## Fiyatlar
 
-Aralık 2026'da Türkiye'deki muadil ürünlerin online fiyatlarına göre belirlendi (ayrıntılı tablo `../rootfit/README.md` içinde).
+Aralık 2026'da Türkiye'deki muadil ürünlerin online fiyatlarına göre belirlendi (ayrıntılı tablo `../rootfit/README.md` içinde). Yeni ürünler için kıyas: 7'li shot paketleri 229–499 TL, 250–500 ml proteinli içecekler şişe başına yaklaşık 90–120 TL.
 
 | Ürün | Fiyat |
 |---|---|
@@ -53,6 +49,8 @@ Aralık 2026'da Türkiye'deki muadil ürünlerin online fiyatlarına göre belir
 | Kurutulmuş Cennet Elması Cipsi, 70 g | 189,90 TL |
 | Bitter Çikolata Kaplı Cennet Elması, 80 g | 229,90 TL |
 | Ceviz & Fındık Protein Topları, 120 g | 149,90 TL |
+| Proteinli Cennet Elması Smoothie, 250 ml | 89,90 TL |
+| Glow Üzüm Shot, 7'li ahşap kutu | 449,90 TL |
 
 ## Dosya yapısı
 

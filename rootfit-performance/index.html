@@ -62,7 +62,7 @@
       <p class="info-cat" id="infoCat">Protein Bar</p>
       <h2 class="info-name" id="infoName">Nar &amp; Kakao</h2>
       <p class="info-desc" id="infoDesc">Ege narının mayhoşluğu ve kakao.</p>
-      <button class="info-more" id="infoMore" data-detail="bar-nar">Ürün detayları <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <button class="info-more" id="infoMore" data-detail="bar-nar">Ürün özellikleri <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       <dl class="info-stats" id="infoStats"></dl>
       <div class="info-buy">
         <span class="info-price" id="infoPrice">64,90 TL</span>
@@ -70,6 +70,12 @@
       </div>
     </div>
   </div>
+
+  <!-- In-hero product details: unfolds when a product on the wheel is clicked -->
+  <aside class="hero-detail" id="heroDetail" aria-label="Ürün özellikleri" aria-hidden="true" inert>
+    <button class="hd-back"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg> Çarka dön</button>
+    <div class="hd-body" id="hdBody"></div>
+  </aside>
 
   <div class="hero-controls">
     <div class="counter" aria-hidden="true"><b id="cur">01</b><span>/</span><span id="tot">07</span></div>
@@ -98,7 +104,7 @@
     <header class="sec-head" data-reveal>
       <p class="kicker">01 — Mağaza</p>
       <h2 class="display">Öne çıkanlar</h2>
-      <p class="sec-lead">Antrenman çantasına, ofis çekmecesine, kahvaltı sofrasına. Yedi ürün, tek kural: kısa içerik listesi.</p>
+      <p class="sec-lead">Antrenman çantasına, ofis çekmecesine, kahvaltı sofrasına. Dokuz ürün, tek kural: kısa içerik listesi. Bir karta dokun, özellikleri hemen altında açılsın.</p>
     </header>
     <div class="feat-grid" id="featGrid"></div>
   </div>
@@ -135,6 +141,8 @@
           <li style="--v:15"><span>Protein Bar · 50 g</span><b>15 g</b><i></i></li>
           <li style="--v:12"><span>Proteinli Zeytin Ezmesi</span><b>12 g</b><i></i></li>
           <li style="--v:12"><span>Proteinli Zeytinli Kraker · 80 g</span><b>12 g</b><i></i></li>
+          <li style="--v:12"><span>Proteinli Cennet Elması Smoothie · 250 ml</span><b>12 g</b><i></i></li>
+          <li style="--v:12"><span>Ceviz &amp; Fındık Protein Topları · 120 g</span><b>12 g</b><i></i></li>
         </ul>
         <p class="note">Değerler ürün etiketlerinde yazan protein miktarlarıdır.</p>
       </article>
@@ -176,7 +184,7 @@
     </div>
     <div class="perf-stats" data-reveal>
       <div><b data-count="15">0</b><span>g protein / bar</span></div>
-      <div><b data-count="7">0</b><span>ürün</span></div>
+      <div><b data-count="9">0</b><span>ürün</span></div>
       <div><b data-count="1">0</b><span>şehir: Denizli</span></div>
       <div><b data-count="0">0</b><span>g ilave şeker</span></div>
     </div>
@@ -247,21 +255,6 @@
   <div class="lines" id="lines"></div>
   <div class="drawer-foot" id="drawerFoot"></div>
 </aside>
-<!-- ============ PRODUCT DETAIL ============ -->
-<div class="pd" id="pd" role="dialog" aria-modal="true" aria-labelledby="pdName" aria-hidden="true" inert>
-  <div class="pd-box" id="pdBox">
-    <button class="round pd-x" data-pd-close aria-label="Ürün detayını kapat"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-    <div class="pd-media" id="pdMedia">
-      <img id="pdImg" src="img/bar-nar-kakao.webp" alt="">
-      <div class="pd-nav">
-        <button class="round" id="pdPrev" aria-label="Önceki ürün"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
-        <span id="pdCount">01 / 07</span>
-        <button class="round" id="pdNext" aria-label="Sonraki ürün"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
-      </div>
-    </div>
-    <div class="pd-body" id="pdBody"></div>
-  </div>
-</div>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="js/products.js"></script>
